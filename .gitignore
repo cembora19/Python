@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.venv/
+venv/
+
+# Generated learning-project data
+day29PasswordManager/data.txt
+day29PasswordManager/data.json
+day29PasswordManager/data2.json
